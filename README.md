@@ -1,1 +1,1 @@
-# krillion-solver
+# Krillion Solver
